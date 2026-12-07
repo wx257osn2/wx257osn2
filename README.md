@@ -14,7 +14,16 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 <table>
 <tr><td align=center>
 
-[![wx257osn2/veiler](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=veiler&theme=dark_github_repocar)](https://github.com/wx257osn2/veiler)
+
+<a href="https://github.com/wx257osn2/veiler">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=veiler&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=veiler&theme=light_github_repocard" alt="wx257osn2/veiler" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -28,7 +37,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/will](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=will&theme=dark_github_repocar)](https://github.com/wx257osn2/will)
+<a href="https://github.com/wx257osn2/will">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=will&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=will&theme=light_github_repocard" alt="wx257osn2/will" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -39,7 +56,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/linse](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=linse&theme=dark_github_repocar)](https://github.com/wx257osn2/linse)
+<a href="https://github.com/wx257osn2/linse">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=linse&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=linse&theme=light_github_repocard" alt="wx257osn2/linse" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -48,7 +73,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/qoixx](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=qoixx&theme=dark_github_repocar)](https://github.com/wx257osn2/qoixx)
+<a href="https://github.com/wx257osn2/qoixx">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=qoixx&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=qoixx&theme=light_github_repocard" alt="wx257osn2/qoixx" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -58,7 +91,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/holiday_jp-cxx](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=holiday_jp-cxx&theme=dark_github_repocar)](https://github.com/wx257osn2/holiday_jp-cxx)
+<a href="https://github.com/wx257osn2/holiday_jp-cxx">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=holiday_jp-cxx&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=holiday_jp-cxx&theme=light_github_repocard" alt="wx257osn2/holiday_jp-cxx" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -68,7 +109,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/veiler_opaque_bool](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=veiler_opaque_bool&theme=dark_github_repocar)](https://github.com/wx257osn2/veiler_opaque_bool)
+<a href="https://github.com/wx257osn2/veiler_opaque_bool">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=veiler_opaque_bool&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=veiler_opaque_bool&theme=light_github_repocard" alt="wx257osn2/veiler_opaque_bool" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -77,7 +126,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/clockwork_base32_cxx](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=clockwork_base32_cxx&theme=dark_github_repocar)](https://github.com/wx257osn2/clockwork_base32_cxx)
+<a href="https://github.com/wx257osn2/clockwork_base32_cxx">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=clockwork_base32_cxx&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=clockwork_base32_cxx&theme=light_github_repocard" alt="wx257osn2/clockwork_base32_cxx" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -92,7 +149,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 <table>
 <tr><td align=center>
 
-[![messer-cpp/messer](https://github-stats-extended.vercel.app/api/pin/?username=messer-cpp&repo=messer&theme=dark_github_repocar&show_owner=true)](https://github.com/messer-cpp/messer)
+<a href="https://github.com/messer-cpp/messer">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=messer-cpp&repo=messer&theme=dark_github_repocard&show_owner=true"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=messer-cpp&repo=messer&theme=light_github_repocard&show_owner=true" alt="messer-cpp/messer" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -102,7 +167,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/cxx_environment](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=cxx_environment&theme=dark_github_repocar)](https://github.com/wx257osn2/cxx_environment)
+<a href="https://github.com/wx257osn2/cxx_environment">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=cxx_environment&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=cxx_environment&theme=light_github_repocard" alt="wx257osn2/cxx_environment" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -114,7 +187,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/setup-apptainer](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=setup-apptainer&theme=dark_github_repocar)](https://github.com/wx257osn2/setup-apptainer)
+<a href="https://github.com/wx257osn2/setup-apptainer">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=setup-apptainer&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=setup-apptainer&theme=light_github_repocard" alt="wx257osn2/setup-apptainer" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -124,7 +205,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/qoi-benchmark](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=qoi-benchmark&theme=dark_github_repocar)](https://github.com/wx257osn2/qoi-benchmark)
+<a href="https://github.com/wx257osn2/qoi-benchmark">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=qoi-benchmark&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=qoi-benchmark&theme=light_github_repocard" alt="wx257osn2/qoi-benchmark" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -139,7 +228,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/symboli_loader](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_loader&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_loader)
+<a href="https://github.com/wx257osn2/symboli_loader">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_loader&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_loader&theme=light_github_repocard" alt="wx257osn2/symboli_loader" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -148,10 +245,42 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/symboli_renderer](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_renderer&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_renderer)<br/>
-[![wx257osn2/symboli_carotene_dump](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_carotene_dump&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_carotene_dump)<br/>
-[![wx257osn2/symboli_prelude](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_prelude&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_prelude)<br/>
-[![wx257osn2/symboli_carotene_core](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_carotene_core&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_carotene_core)
+<a href="https://github.com/wx257osn2/symboli_renderer">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_renderer&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_renderer&theme=light_github_repocard" alt="wx257osn2/symboli_renderer" />
+  </picture>
+</a><br/>
+<a href="https://github.com/wx257osn2/symboli_carotene_dump">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_carotene_dump&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_carotene_dump&theme=light_github_repocard" alt="wx257osn2/symboli_carotene_dump" />
+  </picture>
+</a><br/>
+<a href="https://github.com/wx257osn2/symboli_prelude">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_prelude&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_prelude&theme=light_github_repocard" alt="wx257osn2/symboli_prelude" />
+  </picture>
+</a><br/>
+<a href="https://github.com/wx257osn2/symboli_carotene_core">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_carotene_core&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_carotene_core&theme=light_github_repocard" alt="wx257osn2/symboli_carotene_core" />
+  </picture>
+</a>
 
 </td><td>
 
@@ -160,7 +289,15 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/mkln](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=mkln&theme=dark_github_repocar)](https://github.com/wx257osn2/mkln)
+<a href="https://github.com/wx257osn2/mkln">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=mkln&theme=dark_github_repocard"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=mkln&theme=light_github_repocard" alt="wx257osn2/mkln" />
+  </picture>
+</a>
 
 </td><td>
 
