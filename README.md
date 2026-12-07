@@ -14,7 +14,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 <table>
 <tr><td align=center>
 
-[![wx257osn2/veiler](https://gh-card.dev/repos/wx257osn2/veiler.svg?fullname=)](https://github.com/wx257osn2/veiler)
+[![wx257osn2/veiler](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=veiler&theme=dark_github_repocar)](https://github.com/wx257osn2/veiler)
 
 </td><td>
 
@@ -28,7 +28,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/will](https://gh-card.dev/repos/wx257osn2/will.svg?fullname=)](https://github.com/wx257osn2/will)
+[![wx257osn2/will](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=will&theme=dark_github_repocar)](https://github.com/wx257osn2/will)
 
 </td><td>
 
@@ -39,7 +39,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/linse](https://gh-card.dev/repos/wx257osn2/linse.svg?fullname=)](https://github.com/wx257osn2/linse)
+[![wx257osn2/linse](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=linse&theme=dark_github_repocar)](https://github.com/wx257osn2/linse)
 
 </td><td>
 
@@ -48,7 +48,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/qoixx](https://gh-card.dev/repos/wx257osn2/qoixx.svg?fullname=)](https://github.com/wx257osn2/qoixx)
+[![wx257osn2/qoixx](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=qoixx&theme=dark_github_repocar)](https://github.com/wx257osn2/qoixx)
 
 </td><td>
 
@@ -58,7 +58,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/holiday_jp-cxx](https://gh-card.dev/repos/wx257osn2/holiday_jp-cxx.svg?fullname=)](https://github.com/wx257osn2/holiday_jp-cxx)
+[![wx257osn2/holiday_jp-cxx](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=holiday_jp-cxx&theme=dark_github_repocar)](https://github.com/wx257osn2/holiday_jp-cxx)
 
 </td><td>
 
@@ -68,7 +68,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/veiler_opaque_bool](https://gh-card.dev/repos/wx257osn2/veiler_opaque_bool.svg?fullname=)](https://github.com/wx257osn2/veiler_opaque_bool)
+[![wx257osn2/veiler_opaque_bool](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=veiler_opaque_bool&theme=dark_github_repocar)](https://github.com/wx257osn2/veiler_opaque_bool)
 
 </td><td>
 
@@ -77,7 +77,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/clockwork_base32_cxx](https://gh-card.dev/repos/wx257osn2/clockwork_base32_cxx.svg?fullname=)](https://github.com/wx257osn2/clockwork_base32_cxx)
+[![wx257osn2/clockwork_base32_cxx](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=clockwork_base32_cxx&theme=dark_github_repocar)](https://github.com/wx257osn2/clockwork_base32_cxx)
 
 </td><td>
 
@@ -92,7 +92,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 <table>
 <tr><td align=center>
 
-[![messer-cpp/messer](https://gh-card.dev/repos/messer-cpp/messer.svg?fullname=)](https://github.com/messer-cpp/messer)
+[![messer-cpp/messer](https://github-stats-extended.vercel.app/api/pin/?username=messer-cpp&repo=messer&theme=dark_github_repocar&show_owner=true)](https://github.com/messer-cpp/messer)
 
 </td><td>
 
@@ -102,7 +102,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/cxx_environment](https://gh-card.dev/repos/wx257osn2/cxx_environment.svg?fullname=)](https://github.com/wx257osn2/cxx_environment)
+[![wx257osn2/cxx_environment](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=cxx_environment&theme=dark_github_repocar)](https://github.com/wx257osn2/cxx_environment)
 
 </td><td>
 
@@ -114,7 +114,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/setup-apptainer](https://gh-card.dev/repos/wx257osn2/setup-apptainer.svg?fullname=)](https://github.com/wx257osn2/setup-apptainer)
+[![wx257osn2/setup-apptainer](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=setup-apptainer&theme=dark_github_repocar)](https://github.com/wx257osn2/setup-apptainer)
 
 </td><td>
 
@@ -124,7 +124,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/qoi-benchmark](https://gh-card.dev/repos/wx257osn2/qoi-benchmark.svg?fullname=)](https://github.com/wx257osn2/qoi-benchmark)
+[![wx257osn2/qoi-benchmark](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=qoi-benchmark&theme=dark_github_repocar)](https://github.com/wx257osn2/qoi-benchmark)
 
 </td><td>
 
@@ -139,7 +139,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/symboli_loader](https://gh-card.dev/repos/wx257osn2/symboli_loader.svg?fullname=)](https://github.com/wx257osn2/symboli_loader)
+[![wx257osn2/symboli_loader](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_loader&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_loader)
 
 </td><td>
 
@@ -148,10 +148,10 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/symboli_renderer](https://gh-card.dev/repos/wx257osn2/symboli_renderer.svg?fullname=)](https://github.com/wx257osn2/symboli_renderer)<br/>
-[![wx257osn2/symboli_carotene_dump](https://gh-card.dev/repos/wx257osn2/symboli_carotene_dump.svg?fullname=)](https://github.com/wx257osn2/symboli_carotene_dump)<br/>
-[![wx257osn2/symboli_prelude](https://gh-card.dev/repos/wx257osn2/symboli_prelude.svg?fullname=)](https://github.com/wx257osn2/symboli_prelude)<br/>
-[![wx257osn2/symboli_carotene_core](https://gh-card.dev/repos/wx257osn2/symboli_carotene_core.svg?fullname=)](https://github.com/wx257osn2/symboli_carotene_core)
+[![wx257osn2/symboli_renderer](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_renderer&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_renderer)<br/>
+[![wx257osn2/symboli_carotene_dump](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_carotene_dump&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_carotene_dump)<br/>
+[![wx257osn2/symboli_prelude](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_prelude&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_prelude)<br/>
+[![wx257osn2/symboli_carotene_core](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=symboli_carotene_core&theme=dark_github_repocar)](https://github.com/wx257osn2/symboli_carotene_core)
 
 </td><td>
 
@@ -160,7 +160,7 @@ I'm I, a Japanese Virtual C++ Programmer / IさんはC++が好きなインター
 </td></tr>
 <tr><td align=center>
 
-[![wx257osn2/mkln](https://gh-card.dev/repos/wx257osn2/mkln.svg?fullname=)](https://github.com/wx257osn2/mkln)
+[![wx257osn2/mkln](https://github-stats-extended.vercel.app/api/pin/?username=wx257osn2&repo=mkln&theme=dark_github_repocar)](https://github.com/wx257osn2/mkln)
 
 </td><td>
 
